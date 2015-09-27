@@ -4,3 +4,4 @@ Este projeto é a juntada de sensor de inclinação (chave de mercúrio), sensor
 
 Este código foi postado para ser desmembrado, gerando projetos independentes e refatorado para facilitar seu uso.
 
+![foto1](https://github.com/grupoarduinoeach/centralDeSensores/blob/master/SAM_0760.JPG)
